@@ -1,4 +1,2 @@
 ## Adwaith shaji ✨
-
-will be updating soon Guys ...     
-
+<img src="./terminal-profile.svg" alt="adwaith@syro-global:~" width="100%" />
