@@ -66,7 +66,7 @@
 
     <text x="0" y="234" fill="#27c93f">Interests</text>
     <text x="82" y="234" fill="#c8ffe0">Cybersecurity / Software</text>
-    <text x="82" y="252" fill="#c8ffe0">Infrastructure</text>
+    <text x="82" y="252" fill="#c8ffe0"> / Infrastructure</text>
 
     <text x="0" y="276" fill="#27c93f">Approach</text>
     <text x="82" y="276" fill="#c8ffe0">Unknown</text>
