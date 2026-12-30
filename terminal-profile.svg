@@ -11,7 +11,7 @@
 
     
     <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#000000" fill-opacity="0.22" />
+      <rect width="4" height="1" fill="#0d1117" fill-opacity="0.22" />
     </pattern>
 
     
@@ -29,18 +29,18 @@
   </defs>
 
   
-  <rect width="960" height="440" rx="10" fill="#060907" stroke="#1d3524" stroke-width="1.2" />
+  <rect width="960" height="440" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1.2" />
 
   
-  <rect x="0" y="0" width="960" height="38" rx="10" fill="#0d1410" />
-  <rect x="0" y="26" width="960" height="12" fill="#0d1410" />
+  <rect x="0" y="0" width="960" height="38" rx="10" fill="#0d1117" />
+  <rect x="0" y="26" width="960" height="12" fill="#0d1117" />
   <circle cx="22" cy="19" r="5.5" fill="#ff5f56" />
   <circle cx="40" cy="19" r="5.5" fill="#ffbd2e" />
   <circle cx="58" cy="19" r="5.5" fill="#27c93f" />
   <text x="480" y="23" font-family="ui-monospace, &#39;Cascadia Code&#39;, &#39;Fira Code&#39;, monospace" font-size="12" fill="#8fe8ad" opacity="0.85" text-anchor="middle">
     adwaith@syro-global: ~ — tmux (pts/0)
   </text>
-  <line x1="0" y1="38" x2="960" y2="38" stroke="#00ff41" stroke-opacity="0.16" />
+  <line x1="0" y1="38" x2="960" y2="38" stroke="#30363d" stroke-opacity="0.9" />
 
   
   <line x1="650" y1="38" x2="650" y2="412" stroke="#00ff41" stroke-opacity="0.14" stroke-dasharray="3,3" />
@@ -139,8 +139,8 @@
   </g>
 
   
-  <rect x="0" y="412" width="960" height="28" rx="0" fill="#0d1711" />
-  <line x1="0" y1="412" x2="960" y2="412" stroke="#00ff41" stroke-opacity="0.16" />
+  <rect x="0" y="412" width="960" height="28" rx="0" fill="#0d1117" />
+  <line x1="0" y1="412" x2="960" y2="412" stroke="#30363d" stroke-opacity="0.9" />
   <text x="20" y="430" font-family="ui-monospace, &#39;Cascadia Code&#39;, monospace" font-size="11" fill="#00ff41">
     [0] 0:bash*  1:git  2:notes
   </text>
