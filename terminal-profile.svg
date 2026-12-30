@@ -10,11 +10,6 @@
     </filter>
 
     
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#0d1117" fill-opacity="0.22" />
-    </pattern>
-
-    
     <clipPath id="r1"><rect x="26" y="64" width="0" height="24"><animate attributeName="width" from="0" to="610" dur="0.7s" begin="0.2s" fill="freeze" /></rect></clipPath>
     <clipPath id="r2"><rect x="26" y="90" width="0" height="24"><animate attributeName="width" from="0" to="610" dur="0.9s" begin="0.9s" fill="freeze" /></rect></clipPath>
     <clipPath id="r3"><rect x="26" y="128" width="0" height="24"><animate attributeName="width" from="0" to="610" dur="0.8s" begin="2.0s" fill="freeze" /></rect></clipPath>
@@ -29,49 +24,48 @@
   </defs>
 
   
-  <rect width="960" height="440" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1.2" />
+  <rect width="960" height="440" fill="#0d1117" />
 
   
-  <rect x="0" y="0" width="960" height="38" rx="10" fill="#0d1117" />
-  <rect x="0" y="26" width="960" height="12" fill="#0d1117" />
+  <rect x="0" y="0" width="960" height="38" fill="#0d1117" />
   <circle cx="22" cy="19" r="5.5" fill="#ff5f56" />
   <circle cx="40" cy="19" r="5.5" fill="#ffbd2e" />
   <circle cx="58" cy="19" r="5.5" fill="#27c93f" />
   <text x="480" y="23" font-family="ui-monospace, &#39;Cascadia Code&#39;, &#39;Fira Code&#39;, monospace" font-size="12" fill="#8fe8ad" opacity="0.85" text-anchor="middle">
-    adwaith@syro-global: ~ — tmux (pts/0)
+    Adwaith: ~ — tmux (pts/0)
   </text>
-  <line x1="0" y1="38" x2="960" y2="38" stroke="#30363d" stroke-opacity="0.9" />
+  <line x1="0" y1="38" x2="960" y2="38" stroke="#30363d" stroke-width="1" />
 
   
-  <line x1="650" y1="38" x2="650" y2="412" stroke="#00ff41" stroke-opacity="0.14" stroke-dasharray="3,3" />
+  <line x1="650" y1="38" x2="650" y2="412" stroke="#30363d" stroke-width="1" stroke-dasharray="3,3" />
 
   
   <g font-family="ui-monospace, &#39;Cascadia Code&#39;, &#39;Fira Code&#39;, monospace" font-size="13.5" filter="url(#glow)">
     <g clip-path="url(#r1)">
       <text x="26" y="82">
-        <tspan fill="#27c93f">adwaith@syro</tspan><tspan fill="#5c7563">:</tspan><tspan fill="#ffbd2e">~</tspan><tspan fill="#00ff41">$ id &amp;&amp; whoami</tspan>
+        <tspan fill="#27c93f">Adwaith</tspan><tspan fill="#6e7681">:</tspan><tspan fill="#ffbd2e">~</tspan><tspan fill="#00ff41">$ id &amp;&amp; who is he ?!</tspan>
       </text>
     </g>
     <g clip-path="url(#r2)">
       <text x="26" y="108" fill="#b9ffd2">
-        uid=1000(adwaith shaji)  org=syro  role=founder
+        uid=1000(Adwaith)  org=syro  role=founder
       </text>
     </g>
 
     <g clip-path="url(#r3)">
       <text x="26" y="146">
-        <tspan fill="#27c93f">adwaith@syro</tspan><tspan fill="#5c7563">:</tspan><tspan fill="#ffbd2e">~</tspan><tspan fill="#00ff41">$ grep -E 'edu|track' /etc/bio.conf</tspan>
+        <tspan fill="#27c93f">Adwaith</tspan><tspan fill="#6e7681">:</tspan><tspan fill="#ffbd2e">~</tspan><tspan fill="#00ff41">$ grep -E 'edu|track' /etc/bio.conf</tspan>
       </text>
     </g>
     <g clip-path="url(#r4)">
       <text x="26" y="172" fill="#b9ffd2">
-        NIOS Class 12  |  Math · Physics · Chem · CS · Eng · Hindi
+        CS
       </text>
     </g>
 
     <g clip-path="url(#r5)">
       <text x="26" y="210">
-        <tspan fill="#27c93f">adwaith@syro</tspan><tspan fill="#5c7563">:</tspan><tspan fill="#ffbd2e">~</tspan><tspan fill="#00ff41">$ cat ~/.config/interests.env</tspan>
+        <tspan fill="#27c93f">Adwaith</tspan><tspan fill="#6e7681">:</tspan><tspan fill="#ffbd2e">~</tspan><tspan fill="#00ff41">$ cat ~/.config/interests.env</tspan>
       </text>
     </g>
     <g clip-path="url(#r6)">
@@ -82,7 +76,7 @@
 
     <g clip-path="url(#r7)">
       <text x="26" y="274">
-        <tspan fill="#27c93f">adwaith@syro</tspan><tspan fill="#5c7563">:</tspan><tspan fill="#ffbd2e">~</tspan><tspan fill="#00ff41">$ ls -1 ~/projects</tspan>
+        <tspan fill="#27c93f">adwaith@syro</tspan><tspan fill="#6e7681">:</tspan><tspan fill="#ffbd2e">~</tspan><tspan fill="#00ff41">$ ls -1 ~/projects</tspan>
       </text>
     </g>
     <g clip-path="url(#r8)">
@@ -93,7 +87,7 @@
 
     <g clip-path="url(#r9)">
       <text x="26" y="338">
-        <tspan fill="#27c93f">adwaith@syro</tspan><tspan fill="#5c7563">:</tspan><tspan fill="#ffbd2e">~</tspan><tspan fill="#00ff41">$ git remote get-url origin</tspan>
+        <tspan fill="#27c93f">Adwaith</tspan><tspan fill="#6e7681">:</tspan><tspan fill="#ffbd2e">~</tspan><tspan fill="#00ff41">$ git remote get-url origin</tspan>
       </text>
     </g>
     <g clip-path="url(#r10)">
@@ -104,7 +98,7 @@
 
     <g clip-path="url(#r11)">
       <text x="26" y="396">
-        <tspan fill="#27c93f">adwaith@syro</tspan><tspan fill="#5c7563">:</tspan><tspan fill="#ffbd2e">~</tspan><tspan fill="#00ff41">$ </tspan>
+        <tspan fill="#27c93f">Adwaith</tspan><tspan fill="#6e7681">:</tspan><tspan fill="#ffbd2e">~</tspan><tspan fill="#00ff41">$ </tspan>
       </text>
       <rect x="158" y="383" width="9" height="16" fill="#00ff41">
         <animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite" />
@@ -115,7 +109,7 @@
   
   <g font-family="ui-monospace, &#39;Cascadia Code&#39;, &#39;Fira Code&#39;, monospace" font-size="12.5" transform="translate(674, 72)">
     <text x="0" y="0" fill="#00ff41" font-weight="bold">SYSINFO // NODE-01</text>
-    <line x1="0" y1="10" x2="258" y2="10" stroke="#00ff41" stroke-opacity="0.22" />
+    <line x1="0" y1="10" x2="258" y2="10" stroke="#30363d" stroke-width="1" />
 
     <text x="0" y="36"><tspan fill="#27c93f">user</tspan>      <tspan fill="#c8ffe0">adwaith shaji</tspan></text>
     <text x="0" y="60"><tspan fill="#27c93f">handle</tspan>    <tspan fill="#c8ffe0">@s12101406-sys</tspan></text>
@@ -126,7 +120,7 @@
     <text x="0" y="180"><tspan fill="#27c93f">writing</tspan>   <tspan fill="#c8ffe0">Escapism (upcoming)</tspan></text>
     <text x="0" y="204"><tspan fill="#27c93f">design</tspan>    <tspan fill="#c8ffe0">clean / minimal</tspan></text>
 
-    <line x1="0" y1="228" x2="258" y2="228" stroke="#00ff41" stroke-opacity="0.16" />
+    <line x1="0" y1="228" x2="258" y2="228" stroke="#30363d" stroke-width="1" />
 
     
     <text x="0" y="254" fill="#6f9c7e" font-size="11.5">PALETTE</text>
@@ -135,19 +129,16 @@
     <rect x="60" y="266" width="24" height="10" rx="2" fill="#27c93f" />
     <rect x="90" y="266" width="24" height="10" rx="2" fill="#00ff41" />
     <rect x="120" y="266" width="24" height="10" rx="2" fill="#b9ffd2" />
-    <rect x="150" y="266" width="24" height="10" rx="2" fill="#1d3524" />
+    <rect x="150" y="266" width="24" height="10" rx="2" fill="#21262d" />
   </g>
 
   
-  <rect x="0" y="412" width="960" height="28" rx="0" fill="#0d1117" />
-  <line x1="0" y1="412" x2="960" y2="412" stroke="#30363d" stroke-opacity="0.9" />
+  <rect x="0" y="412" width="960" height="28" fill="#0d1117" />
+  <line x1="0" y1="412" x2="960" y2="412" stroke="#30363d" stroke-width="1" />
   <text x="20" y="430" font-family="ui-monospace, &#39;Cascadia Code&#39;, monospace" font-size="11" fill="#00ff41">
     [0] 0:bash*  1:git  2:notes
   </text>
   <text x="940" y="430" font-family="ui-monospace, &#39;Cascadia Code&#39;, monospace" font-size="11" fill="#7dff9e" opacity="0.7" text-anchor="end">
     UTF-8  |  e2ee: on  |  exit 0
   </text>
-
-  
-  <rect width="960" height="440" rx="10" fill="url(#scan)" pointer-events="none" />
 </svg>
