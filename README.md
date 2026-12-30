@@ -1,1 +1,4 @@
-<img src="./terminal-profile.svg?v=2" alt="adwaith@github:~" width="100%" />
+
+<p align="center">
+  <img src="./terminal-profile.svg" alt="Adwaith Terminal Profile" width="100%">
+</p>
