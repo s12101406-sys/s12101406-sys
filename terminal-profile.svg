@@ -1,64 +1,66 @@
 ```svg
-<svg width="960" height="440" viewBox="0 0 960 440" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
-      <feGaussianBlur stdDeviation="1.1" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="960" height="440"
+     viewBox="0 0 960 440">
 
   <rect width="960" height="440" fill="#0d1117"/>
 
   <!-- Terminal header -->
   <rect width="960" height="38" fill="#0d1117"/>
+
   <circle cx="22" cy="19" r="5.5" fill="#ff5f56"/>
   <circle cx="40" cy="19" r="5.5" fill="#ffbd2e"/>
   <circle cx="58" cy="19" r="5.5" fill="#27c93f"/>
 
   <text x="480" y="23"
         font-family="monospace"
-        font-size="12" fill="#8fe8ad"
-        opacity="0.85" text-anchor="middle">
+        font-size="12"
+        fill="#8fe8ad"
+        text-anchor="middle">
     Adwaith — digital identity / node-01
   </text>
 
   <line x1="0" y1="38" x2="960" y2="38" stroke="#30363d"/>
 
-  <!-- Divider -->
+  <!-- Vertical divider -->
   <line x1="650" y1="38" x2="650" y2="412"
-        stroke="#30363d" stroke-width="1" stroke-dasharray="3,3"/>
+        stroke="#30363d"
+        stroke-dasharray="3,3"/>
 
-  <!-- Main content -->
-  <g font-family="monospace" font-size="13.5" filter="url(#glow)">
+  <!-- Left terminal section -->
+  <g font-family="monospace" font-size="13.5">
 
-    <text x="26" y="82" fill="#00ff41" font-weight="bold">
-      01 / THE PERSON
+    <text x="26" y="82"
+          fill="#00ff41"
+          font-weight="bold">
+      THE PERSON
     </text>
 
     <text x="26" y="108" fill="#b9ffd2">
       Developer, founder &amp; curious builder.
     </text>
 
-    <text x="26" y="146" fill="#00ff41" font-weight="bold">
-      02 / CURRENTLY EXPLORING
+    <text x="26" y="146"
+          fill="#00ff41"
+          font-weight="bold">
+      CURRENTLY EXPLORING
     </text>
 
     <text x="26" y="172" fill="#b9ffd2">
       Linux, cybersecurity, networking &amp; systems.
     </text>
 
-    <text x="26" y="338" fill="#00ff41" font-weight="bold">
-      03 / FIND ME ON
+    <text x="26" y="238"
+          fill="#00ff41"
+          font-weight="bold">
+      FIND ME ON
     </text>
 
-    <text x="26" y="364" fill="#b9ffd2">
+    <text x="26" y="264" fill="#b9ffd2">
       founder.syro-global.com
     </text>
 
-    <text x="26" y="396">
+    <text x="26" y="310">
       <tspan fill="#27c93f">Adwaith</tspan>
       <tspan fill="#6e7681">:</tspan>
       <tspan fill="#ffbd2e">~</tspan>
@@ -68,15 +70,18 @@
 
   </g>
 
-  <!-- Right information panel -->
+  <!-- Right profile panel -->
   <g font-family="monospace" font-size="12.5"
-     transform="translate(674, 72)">
+     transform="translate(674,72)">
 
-    <text x="0" y="0" fill="#00ff41" font-weight="bold">
+    <text x="0" y="0"
+          fill="#00ff41"
+          font-weight="bold">
       ADWAITH // PROFILE
     </text>
 
-    <line x1="0" y1="10" x2="258" y2="10" stroke="#30363d"/>
+    <line x1="0" y1="10" x2="258" y2="10"
+          stroke="#30363d"/>
 
     <text x="0" y="36">
       <tspan fill="#27c93f">Name</tspan>
@@ -130,36 +135,52 @@
       <tspan fill="#c8ffe0"> Unknown</tspan>
     </text>
 
-    <line x1="0" y1="280" x2="258" y2="280" stroke="#30363d"/>
+    <line x1="0" y1="280" x2="258" y2="280"
+          stroke="#30363d"/>
 
-    <text x="0" y="304" fill="#6f9c7e" font-size="11.5">
+    <text x="0" y="304"
+          fill="#6f9c7e"
+          font-size="11.5">
       VISUAL IDENTITY
     </text>
 
-    <rect x="0" y="316" width="24" height="10" rx="2" fill="#ff5f56"/>
-    <rect x="30" y="316" width="24" height="10" rx="2" fill="#ffbd2e"/>
-    <rect x="60" y="316" width="24" height="10" rx="2" fill="#27c93f"/>
-    <rect x="90" y="316" width="24" height="10" rx="2" fill="#00ff41"/>
-    <rect x="120" y="316" width="24" height="10" rx="2" fill="#b9ffd2"/>
-    <rect x="150" y="316" width="24" height="10" rx="2" fill="#21262d"/>
+    <rect x="0" y="316" width="24" height="10"
+          rx="2" fill="#ff5f56"/>
+    <rect x="30" y="316" width="24" height="10"
+          rx="2" fill="#ffbd2e"/>
+    <rect x="60" y="316" width="24" height="10"
+          rx="2" fill="#27c93f"/>
+    <rect x="90" y="316" width="24" height="10"
+          rx="2" fill="#00ff41"/>
+    <rect x="120" y="316" width="24" height="10"
+          rx="2" fill="#b9ffd2"/>
+    <rect x="150" y="316" width="24" height="10"
+          rx="2" fill="#21262d"/>
 
   </g>
 
   <!-- Footer -->
-  <rect x="0" y="412" width="960" height="28" fill="#0d1117"/>
-  <line x1="0" y1="412" x2="960" y2="412" stroke="#30363d"/>
+  <rect x="0" y="412" width="960" height="28"
+        fill="#0d1117"/>
+
+  <line x1="0" y1="412" x2="960" y2="412"
+        stroke="#30363d"/>
 
   <text x="20" y="430"
         font-family="monospace"
-        font-size="11" fill="#00ff41">
-    [0] 0:identity*  1:projects  2:exploration
+        font-size="11"
+        fill="#00ff41">
+    IDENTITY // PROJECTS // EXPLORATION
   </text>
 
   <text x="940" y="430"
         font-family="monospace"
-        font-size="11" fill="#7dff9e"
-        opacity="0.7" text-anchor="end">
+        font-size="11"
+        fill="#7dff9e"
+        opacity="0.7"
+        text-anchor="end">
     UTF-8 | STATUS: BUILDING | exit 0
   </text>
+
 </svg>
 ```
