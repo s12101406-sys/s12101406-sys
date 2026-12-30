@@ -9,14 +9,6 @@
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-
-    <clipPath id="r1"><rect x="26" y="64" width="0" height="24"><animate attributeName="width" from="0" to="610" dur="0.7s" begin="0.2s" fill="freeze"/></rect></clipPath>
-    <clipPath id="r2"><rect x="26" y="90" width="0" height="24"><animate attributeName="width" from="0" to="610" dur="0.9s" begin="0.9s" fill="freeze"/></rect></clipPath>
-    <clipPath id="r3"><rect x="26" y="128" width="0" height="24"><animate attributeName="width" from="0" to="610" dur="0.8s" begin="2s" fill="freeze"/></rect></clipPath>
-    <clipPath id="r4"><rect x="26" y="154" width="0" height="24"><animate attributeName="width" from="0" to="610" dur="1s" begin="2.8s" fill="freeze"/></rect></clipPath>
-    <clipPath id="r9"><rect x="26" y="320" width="0" height="24"><animate attributeName="width" from="0" to="610" dur="0.7s" begin="8s" fill="freeze"/></rect></clipPath>
-    <clipPath id="r10"><rect x="26" y="346" width="0" height="24"><animate attributeName="width" from="0" to="610" dur="0.9s" begin="8.7s" fill="freeze"/></rect></clipPath>
-    <clipPath id="r11"><rect x="26" y="378" width="0" height="24"><animate attributeName="width" from="0" to="610" dur="0.5s" begin="9.8s" fill="freeze"/></rect></clipPath>
   </defs>
 
   <rect width="960" height="440" fill="#0d1117"/>
@@ -28,9 +20,9 @@
   <circle cx="58" cy="19" r="5.5" fill="#27c93f"/>
 
   <text x="480" y="23"
-        font-family="ui-monospace, 'Cascadia Code', 'Fira Code', monospace"
-        font-size="12" fill="#8fe8ad" opacity="0.85"
-        text-anchor="middle">
+        font-family="monospace"
+        font-size="12" fill="#8fe8ad"
+        opacity="0.85" text-anchor="middle">
     Adwaith — digital identity / node-01
   </text>
 
@@ -41,65 +33,44 @@
         stroke="#30363d" stroke-width="1" stroke-dasharray="3,3"/>
 
   <!-- Main content -->
-  <g font-family="ui-monospace, 'Cascadia Code', 'Fira Code', monospace"
-     font-size="13.5" filter="url(#glow)">
+  <g font-family="monospace" font-size="13.5" filter="url(#glow)">
 
-    <g clip-path="url(#r1)">
-      <text x="26" y="82">
-        <tspan fill="#00ff41" font-weight="bold">01 / THE PERSON</tspan>
-      </text>
-    </g>
+    <text x="26" y="82" fill="#00ff41" font-weight="bold">
+      01 / THE PERSON
+    </text>
 
-    <g clip-path="url(#r2)">
-      <text x="26" y="108" fill="#b9ffd2">
-        Developer, founder &amp; curious builder.
-      </text>
-    </g>
+    <text x="26" y="108" fill="#b9ffd2">
+      Developer, founder &amp; curious builder.
+    </text>
 
-    <g clip-path="url(#r3)">
-      <text x="26" y="146">
-        <tspan fill="#00ff41" font-weight="bold">02 / CURRENTLY EXPLORING</tspan>
-      </text>
-    </g>
+    <text x="26" y="146" fill="#00ff41" font-weight="bold">
+      02 / CURRENTLY EXPLORING
+    </text>
 
-    <g clip-path="url(#r4)">
-      <text x="26" y="172" fill="#b9ffd2">
-        Linux, cybersecurity, networking &amp; systems.
-      </text>
-    </g>
+    <text x="26" y="172" fill="#b9ffd2">
+      Linux, cybersecurity, networking &amp; systems.
+    </text>
 
-    <g clip-path="url(#r9)">
-      <text x="26" y="338">
-        <tspan fill="#00ff41" font-weight="bold">03 / FIND ME ON</tspan>
-      </text>
-    </g>
+    <text x="26" y="338" fill="#00ff41" font-weight="bold">
+      03 / FIND ME ON
+    </text>
 
-    <g clip-path="url(#r10)">
-      <text x="26" y="364" fill="#b9ffd2">
-        founder.syro-global.com
-      </text>
-    </g>
+    <text x="26" y="364" fill="#b9ffd2">
+      founder.syro-global.com
+    </text>
 
-    <g clip-path="url(#r11)">
-      <text x="26" y="396">
-        <tspan fill="#27c93f">Adwaith</tspan>
-        <tspan fill="#6e7681">:</tspan>
-        <tspan fill="#ffbd2e">~</tspan>
-        <tspan fill="#00ff41">$ </tspan>
-      </text>
-      <rect x="126" y="383" width="9" height="16" fill="#00ff41">
-        <animate attributeName="opacity"
-                 values="1;0;1"
-                 dur="0.85s"
-                 repeatCount="indefinite"/>
-      </rect>
-    </g>
+    <text x="26" y="396">
+      <tspan fill="#27c93f">Adwaith</tspan>
+      <tspan fill="#6e7681">:</tspan>
+      <tspan fill="#ffbd2e">~</tspan>
+      <tspan fill="#00ff41">$ </tspan>
+      <tspan fill="#00ff41">█</tspan>
+    </text>
 
   </g>
 
   <!-- Right information panel -->
-  <g font-family="ui-monospace, 'Cascadia Code', 'Fira Code', monospace"
-     font-size="12.5"
+  <g font-family="monospace" font-size="12.5"
      transform="translate(674, 72)">
 
     <text x="0" y="0" fill="#00ff41" font-weight="bold">
@@ -120,50 +91,58 @@
 
     <text x="0" y="84">
       <tspan fill="#27c93f">Role</tspan>
-      <tspan fill="#c8ffe0">      Founder / Developer / Bounty Hunter</tspan>
+      <tspan fill="#c8ffe0">      Founder / Developer</tspan>
     </text>
 
-    <text x="0" y="108">
+    <text x="0" y="102" fill="#c8ffe0">
+      Bounty Hunter
+    </text>
+
+    <text x="0" y="126">
       <tspan fill="#27c93f">Languages</tspan>
       <tspan fill="#c8ffe0">  Python / C++ / JavaScript</tspan>
     </text>
 
-    <text x="0" y="132">
+    <text x="0" y="150">
       <tspan fill="#27c93f">Web &amp; Stack</tspan>
-      <tspan fill="#c8ffe0"> HTML5 / CSS3 / React / JS</tspan>
+      <tspan fill="#c8ffe0"> HTML / CSS / React / JS</tspan>
     </text>
 
-    <text x="0" y="156">
-      <tspan fill="#c8ffe0">Node.js / Express / MongoDB / MERN</tspan>
+    <text x="0" y="174" fill="#c8ffe0">
+      Node.js / Express / MongoDB
     </text>
 
-    <text x="0" y="180">
+    <text x="0" y="198">
       <tspan fill="#27c93f">Tools</tspan>
       <tspan fill="#c8ffe0"> Git / GitHub / VS Code / Linux</tspan>
     </text>
 
-    <text x="0" y="204">
+    <text x="0" y="222">
       <tspan fill="#27c93f">Interests</tspan>
-      <tspan fill="#c8ffe0"> Cybersecurity / Software / Infrastructure</tspan>
+      <tspan fill="#c8ffe0"> Cybersecurity / Software</tspan>
     </text>
 
-    <text x="0" y="228">
+    <text x="0" y="240" fill="#c8ffe0">
+      Infrastructure
+    </text>
+
+    <text x="0" y="264">
       <tspan fill="#27c93f">Approach</tspan>
       <tspan fill="#c8ffe0"> Unknown</tspan>
     </text>
 
-    <line x1="0" y1="252" x2="258" y2="252" stroke="#30363d"/>
+    <line x1="0" y1="280" x2="258" y2="280" stroke="#30363d"/>
 
-    <text x="0" y="278" fill="#6f9c7e" font-size="11.5">
+    <text x="0" y="304" fill="#6f9c7e" font-size="11.5">
       VISUAL IDENTITY
     </text>
 
-    <rect x="0" y="290" width="24" height="10" rx="2" fill="#ff5f56"/>
-    <rect x="30" y="290" width="24" height="10" rx="2" fill="#ffbd2e"/>
-    <rect x="60" y="290" width="24" height="10" rx="2" fill="#27c93f"/>
-    <rect x="90" y="290" width="24" height="10" rx="2" fill="#00ff41"/>
-    <rect x="120" y="290" width="24" height="10" rx="2" fill="#b9ffd2"/>
-    <rect x="150" y="290" width="24" height="10" rx="2" fill="#21262d"/>
+    <rect x="0" y="316" width="24" height="10" rx="2" fill="#ff5f56"/>
+    <rect x="30" y="316" width="24" height="10" rx="2" fill="#ffbd2e"/>
+    <rect x="60" y="316" width="24" height="10" rx="2" fill="#27c93f"/>
+    <rect x="90" y="316" width="24" height="10" rx="2" fill="#00ff41"/>
+    <rect x="120" y="316" width="24" height="10" rx="2" fill="#b9ffd2"/>
+    <rect x="150" y="316" width="24" height="10" rx="2" fill="#21262d"/>
 
   </g>
 
@@ -172,17 +151,16 @@
   <line x1="0" y1="412" x2="960" y2="412" stroke="#30363d"/>
 
   <text x="20" y="430"
-        font-family="ui-monospace, 'Cascadia Code', monospace"
+        font-family="monospace"
         font-size="11" fill="#00ff41">
     [0] 0:identity*  1:projects  2:exploration
   </text>
 
   <text x="940" y="430"
-        font-family="ui-monospace, 'Cascadia Code', monospace"
+        font-family="monospace"
         font-size="11" fill="#7dff9e"
         opacity="0.7" text-anchor="end">
     UTF-8 | STATUS: BUILDING | exit 0
   </text>
-
 </svg>
 ```
