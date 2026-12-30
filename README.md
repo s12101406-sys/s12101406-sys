@@ -1,4 +1,5 @@
-
+```html
 <p align="center">
-  <img src="./terminal-profile.svg" alt="Adwaith Terminal Profile" width="100%">
+  <img src="https://raw.githubusercontent.com/s12101406-sys/s12101406-sys/main/terminal-profile.svg" alt="Adwaith Terminal Profile" width="100%">
 </p>
+```
