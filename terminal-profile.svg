@@ -1,64 +1,44 @@
-```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
 
+  <!-- Background -->
   <rect width="960" height="440" fill="#0d1117"/>
 
-  <rect width="960" height="38" fill="#0d1117"/>
+  <!-- Header -->
+  <rect width="960" height="38" fill="#161b22"/>
   <circle cx="22" cy="19" r="5.5" fill="#ff5f56"/>
   <circle cx="40" cy="19" r="5.5" fill="#ffbd2e"/>
   <circle cx="58" cy="19" r="5.5" fill="#27c93f"/>
 
-  <text x="480" y="23" font-family="monospace" font-size="12" fill="#8fe8ad" text-anchor="middle">Adwaith — digital identity / node-01</text>
+  <text x="480" y="23" fill="#8fe8ad" font-family="monospace" font-size="12" text-anchor="middle">Adwaith — digital identity / node-01</text>
 
   <line x1="0" y1="38" x2="960" y2="38" stroke="#30363d"/>
-  <line x1="650" y1="38" x2="650" y2="412" stroke="#30363d" stroke-dasharray="3 3"/>
 
-  <g font-family="monospace" font-size="13.5">
+  <!-- Divider -->
+  <line x1="650" y1="38" x2="650" y2="412" stroke="#30363d" stroke-dasharray="3,3"/>
 
-    <text x="26" y="82" fill="#00ff41" font-weight="bold" opacity="0">
-      THE PERSON
-      <animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.7s" fill="freeze"/>
-    </text>
+  <!-- Left panel -->
+  <g font-family="monospace" font-size="13">
 
-    <text x="26" y="108" fill="#b9ffd2" opacity="0">
-      Developer, founder &amp; curious builder.
-      <animate attributeName="opacity" from="0" to="1" begin="1s" dur="0.8s" fill="freeze"/>
-    </text>
+    <text x="26" y="82" fill="#00ff41" font-weight="bold">THE PERSON</text>
+    <text x="26" y="108" fill="#b9ffd2">Developer, founder &amp; curious builder.</text>
 
-    <text x="26" y="146" fill="#00ff41" font-weight="bold" opacity="0">
-      CURRENTLY EXPLORING
-      <animate attributeName="opacity" from="0" to="1" begin="2s" dur="0.7s" fill="freeze"/>
-    </text>
+    <text x="26" y="146" fill="#00ff41" font-weight="bold">CURRENTLY EXPLORING</text>
+    <text x="26" y="172" fill="#b9ffd2">Linux, cybersecurity, networking &amp; systems.</text>
 
-    <text x="26" y="172" fill="#b9ffd2" opacity="0">
-      Linux, cybersecurity, networking &amp; systems.
-      <animate attributeName="opacity" from="0" to="1" begin="2.8s" dur="0.8s" fill="freeze"/>
-    </text>
-
-    <text x="26" y="238" fill="#00ff41" font-weight="bold" opacity="0">
-      FIND ME ON
-      <animate attributeName="opacity" from="0" to="1" begin="4s" dur="0.7s" fill="freeze"/>
-    </text>
-
-    <text x="26" y="264" fill="#b9ffd2" opacity="0">
-      founder.syro-global.com
-      <animate attributeName="opacity" from="0" to="1" begin="4.8s" dur="0.8s" fill="freeze"/>
-    </text>
+    <text x="26" y="238" fill="#00ff41" font-weight="bold">FIND ME ON</text>
+    <text x="26" y="264" fill="#b9ffd2">founder.syro-global.com</text>
 
     <text x="26" y="310">
       <tspan fill="#27c93f">Adwaith</tspan>
       <tspan fill="#6e7681">:</tspan>
       <tspan fill="#ffbd2e">~</tspan>
-      <tspan fill="#00ff41">$ </tspan>
+      <tspan fill="#00ff41">$ █</tspan>
     </text>
-
-    <rect x="126" y="297" width="9" height="16" fill="#00ff41">
-      <animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/>
-    </rect>
 
   </g>
 
-  <g font-family="monospace" font-size="12.5" transform="translate(674 72)">
+  <!-- Right panel -->
+  <g transform="translate(674,72)" font-family="monospace" font-size="12">
 
     <text x="0" y="0" fill="#00ff41" font-weight="bold">ADWAITH // PROFILE</text>
     <line x1="0" y1="10" x2="258" y2="10" stroke="#30363d"/>
@@ -77,7 +57,7 @@
     <text x="82" y="126" fill="#c8ffe0">Python / C++ / JavaScript</text>
 
     <text x="0" y="150" fill="#27c93f">Web &amp; Stack</text>
-    <text x="82" y="150" fill="#c8ffe0">HTML5 / CSS3 / React / JS</text>
+    <text x="82" y="150" fill="#c8ffe0">HTML / CSS / React / JS</text>
     <text x="82" y="168" fill="#c8ffe0">Node.js / Express / MongoDB</text>
 
     <text x="0" y="192" fill="#27c93f">Tools</text>
@@ -93,7 +73,7 @@
 
     <line x1="0" y1="292" x2="258" y2="292" stroke="#30363d"/>
 
-    <text x="0" y="316" fill="#6f9c7e" font-size="11.5">VISUAL IDENTITY</text>
+    <text x="0" y="316" fill="#6f9c7e" font-size="11">VISUAL IDENTITY</text>
 
     <rect x="0" y="326" width="24" height="10" rx="2" fill="#ff5f56"/>
     <rect x="30" y="326" width="24" height="10" rx="2" fill="#ffbd2e"/>
@@ -104,12 +84,11 @@
 
   </g>
 
-  <rect x="0" y="412" width="960" height="28" fill="#0d1117"/>
+  <!-- Footer -->
   <line x1="0" y1="412" x2="960" y2="412" stroke="#30363d"/>
 
-  <text x="20" y="430" font-family="monospace" font-size="11" fill="#00ff41">IDENTITY // PROJECTS // EXPLORATION</text>
+  <text x="20" y="430" fill="#00ff41" font-family="monospace" font-size="11">IDENTITY // PROJECTS // EXPLORATION</text>
 
-  <text x="940" y="430" font-family="monospace" font-size="11" fill="#7dff9e" text-anchor="end">UTF-8 | STATUS: BUILDING | exit 0</text>
+  <text x="940" y="430" fill="#7dff9e" font-family="monospace" font-size="11" text-anchor="end">UTF-8 | STATUS: BUILDING | exit 0</text>
 
 </svg>
-```
