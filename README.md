@@ -1,1 +1,1 @@
-<img src="./terminal-profile.svg" alt="adwaith@syro-global:~" width="100%" />
+<img src="./terminal-profile.svg?v=2" alt="adwaith@github:~" width="100%" />
